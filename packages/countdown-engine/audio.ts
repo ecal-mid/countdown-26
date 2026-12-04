@@ -12,6 +12,7 @@ export interface PlayOptions {
 export interface SoundInstance {
     setRate(rate: number): void
     setVolume(volume: number): void
+    stop(): void
 }
 
 export interface Sound {
@@ -57,8 +58,12 @@ export function createAudio() {
             bufferSource.loop = isLooping
             bufferSource.loopStart = 0
             bufferSource.loopEnd = buffer.duration
+            let active = true
             bufferSource.addEventListener("ended", () => {
-                instances.splice(instances.indexOf(bufferSource), 1)
+                active = false
+                const index = instances.indexOf(bufferSource)
+                if (index !== -1)
+                    instances.splice(index, 1)
             })
             bufferSource.start()
 
@@ -72,13 +77,20 @@ export function createAudio() {
             function setVolume(volume: number) {
                 gainNode.gain.value = volume
             }
+            function stop() {
+                if (!active)
+                    return
+                active = false
+                bufferSource.stop()
+            }
 
             setRate(opts.rate ?? 1)
             setVolume(opts.volume ?? 1)
 
             return {
                 setRate,
-                setVolume
+                setVolume,
+                stop
             }
         }
 
