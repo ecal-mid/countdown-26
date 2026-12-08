@@ -23,7 +23,7 @@ and open the url shown (e.g. http://localhost:5173). This plays the sequence.
 Open the sketch folder in the browser, e.g. http://localhost:5173/sketches/sample-springs/
 
 ### Create a new sketch
-Duplicate an existing sketch folder in [sketches](sketches), e.g. `sample-sequence-3`, and rename it (e.g. `yourname-3`).
+Duplicate an existing sketch folder in [sketches](sketches), e.g. `sample-sequence-3`, and rename it (e.g. `firstname_3`).
 
 Edit the `sequence` block in its `package.json`:
 
@@ -67,7 +67,7 @@ Call `finish()` when your sketch is done, to continue with the next one. Press `
 Install packages from inside your sketch folder:
 
 ```
-cd sketches/yourname-3
+cd sketches/firstname_3
 npm install three
 ```
 
