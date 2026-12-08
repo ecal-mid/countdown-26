@@ -1,0 +1,14 @@
+{
+  "private": true,
+  "sequence": {
+    "content": "1",
+    "author": "Léana"
+  },
+  "scripts": {
+    "dev": "npm --prefix ../.. run dev"
+  },
+  "dependencies": {
+    "countdown-engine": "*",
+    "countdown-utils": "*"
+  }
+}

@@ -1,0 +1,20 @@
+<svg width="435" height="428" viewBox="0 0 435 428" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g filter="url(#filter0_g_59_290)">
+<path d="M258 4H431V630H258V483V374L4 283L9 263.5L154 285.5L145.5 252L161 256L176 288L258 295V4Z" fill="url(#paint0_linear_59_290)"/>
+</g>
+<defs>
+<filter id="filter0_g_59_290" x="0" y="0" width="435" height="634" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feTurbulence type="fractalNoise" baseFrequency="0.05000000074505806 0.05000000074505806" numOctaves="3" seed="3927" />
+<feDisplacementMap in="shape" scale="8" xChannelSelector="R" yChannelSelector="G" result="displacedImage" width="100%" height="100%" />
+<feMerge result="effect1_texture_59_290">
+<feMergeNode in="displacedImage"/>
+</feMerge>
+</filter>
+<linearGradient id="paint0_linear_59_290" x1="366.5" y1="19" x2="366.5" y2="645" gradientUnits="userSpaceOnUse">
+<stop stop-color="#B46A2A"/>
+<stop offset="1" stop-color="#4D2D11"/>
+</linearGradient>
+</defs>
+</svg>

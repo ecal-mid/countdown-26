@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 430" width="680" height="430">
+<defs><filter id="wig" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="4" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="8" xChannelSelector="R" yChannelSelector="G"/></filter></defs>
+<g filter="url(#wig)" stroke-linecap="round" stroke-linejoin="round">
+<g stroke="#111111" stroke-width="4" transform="rotate(-18 650 386)"><rect x="634" y="368" width="32" height="36" rx="5" fill="#ffffff"/>
+<path d="M634 376 Q650 382 666 376" fill="none" stroke-width="3"/><path d="M642 386 V398 M650 387 V399 M658 386 V398" fill="none" stroke-width="3"/></g>
+</g>
+</svg>

@@ -1,0 +1,23 @@
+<svg width="558" height="396" viewBox="0 0 558 396" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g filter="url(#filter0_g_37_98)">
+<path d="M21.0419 196.896C37.6704 166.133 136.613 93.7966 136.613 93.7966V137.032C136.613 137.032 124.142 203.548 100.03 240.132C81.1216 268.82 50.4885 300.239 21.0419 282.536C-7.62115 265.303 5.13893 226.318 21.0419 196.896Z" fill="#260606"/>
+<path d="M536.958 196.896C520.33 166.133 421.387 93.7966 421.387 93.7966V137.032C421.387 137.032 433.858 203.548 457.97 240.132C476.878 268.82 507.511 300.239 536.958 282.536C565.621 265.303 552.861 226.318 536.958 196.896Z" fill="#260606"/>
+<path d="M276.023 4.00108C224.628 3.82268 184.465 24.0177 147.729 59.9314C97.4677 109.068 147.729 239.843 147.729 239.843C147.729 239.843 198.427 392.059 276.023 391.453C353.111 390.851 402.296 239.843 402.296 239.843C402.296 239.843 452.733 108.888 402.296 59.9314C365.983 24.6843 326.648 4.17681 276.023 4.00108Z" fill="#8A2929"/>
+<ellipse cx="272.558" cy="357.366" rx="32.4265" ry="15.7975" fill="#260606"/>
+<ellipse cx="355.862" cy="235.146" rx="24.9435" ry="44.8982" transform="rotate(15.307 355.862 235.146)" fill="white"/>
+<ellipse cx="24.9435" cy="44.8982" rx="24.9435" ry="44.8982" transform="matrix(-0.964525 0.26399 0.26399 0.964525 208.429 185.256)" fill="white"/>
+<circle cx="196.897" cy="240.131" r="8.31449" fill="#260606"/>
+<circle cx="356.534" cy="240.131" r="8.31449" fill="#260606"/>
+</g>
+<defs>
+<filter id="filter0_g_37_98" x="0" y="0" width="558" height="395.455" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feTurbulence type="fractalNoise" baseFrequency="0.05000000074505806 0.05000000074505806" numOctaves="3" seed="3120" />
+<feDisplacementMap in="shape" scale="8" xChannelSelector="R" yChannelSelector="G" result="displacedImage" width="100%" height="100%" />
+<feMerge result="effect1_texture_37_98">
+<feMergeNode in="displacedImage"/>
+</feMerge>
+</filter>
+</defs>
+</svg>

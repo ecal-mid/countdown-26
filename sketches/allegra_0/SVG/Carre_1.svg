@@ -1,0 +1,35 @@
+<svg width="138" height="138" viewBox="0 0 138 138" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g filter="url(#filter0_g_46_420)">
+<path d="M134 69H69V4L119.375 4C127.452 4 134 10.5478 134 18.625V69Z" fill="url(#paint0_linear_46_420)"/>
+<path d="M4 69H69V134H18.625C10.5478 134 4 127.452 4 119.375L4 69Z" fill="url(#paint1_linear_46_420)"/>
+<path d="M69 69H134V119.375C134 127.452 127.452 134 119.375 134H69V69Z" fill="url(#paint2_linear_46_420)"/>
+<path d="M69 69H4V18.625C4 10.5478 10.5478 4 18.625 4H69V69Z" fill="url(#paint3_linear_46_420)"/>
+</g>
+<defs>
+<filter id="filter0_g_46_420" x="0" y="0" width="138" height="138" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feTurbulence type="fractalNoise" baseFrequency="0.019999999552965164 0.019999999552965164" numOctaves="3" seed="6064" />
+<feDisplacementMap in="shape" scale="8" xChannelSelector="R" yChannelSelector="G" result="displacedImage" width="100%" height="100%" />
+<feMerge result="effect1_texture_46_420">
+<feMergeNode in="displacedImage"/>
+</feMerge>
+</filter>
+<linearGradient id="paint0_linear_46_420" x1="78.3437" y1="60.0625" x2="127.094" y2="11.3125" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FFD88A"/>
+<stop offset="1" stop-color="#F8C256"/>
+</linearGradient>
+<linearGradient id="paint1_linear_46_420" x1="59.6563" y1="77.9375" x2="10.9063" y2="126.687" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FFD88A"/>
+<stop offset="1" stop-color="#F8C256"/>
+</linearGradient>
+<linearGradient id="paint2_linear_46_420" x1="73.875" y1="74.6875" x2="128.719" y2="130.344" gradientUnits="userSpaceOnUse">
+<stop offset="0.436441" stop-color="#925520"/>
+<stop offset="1" stop-color="#673B16"/>
+</linearGradient>
+<linearGradient id="paint3_linear_46_420" x1="64.125" y1="63.3125" x2="9.28125" y2="7.65625" gradientUnits="userSpaceOnUse">
+<stop offset="0.436441" stop-color="#925520"/>
+<stop offset="1" stop-color="#673B16"/>
+</linearGradient>
+</defs>
+</svg>

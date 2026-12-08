@@ -1,0 +1,25 @@
+<svg width="167" height="167" viewBox="0 0 167 167" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g filter="url(#filter0_g_63_331)">
+<path d="M163 83.5C163 127.407 127.407 163 83.5 163C39.5934 163 4 127.407 4 83.5C4 39.5934 39.5934 4 83.5 4C127.407 4 163 39.5934 163 83.5Z" fill="url(#paint0_linear_63_331)"/>
+<path d="M129.587 82.9239C129.587 108.695 108.695 129.587 82.9239 129.587C57.1526 129.587 36.2609 108.695 36.2609 82.9239C36.2609 57.1526 57.1526 36.2609 82.9239 36.2609C108.695 36.2609 129.587 57.1526 129.587 82.9239Z" fill="url(#paint1_linear_63_331)"/>
+</g>
+<defs>
+<filter id="filter0_g_63_331" x="0" y="0" width="167" height="167" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feTurbulence type="fractalNoise" baseFrequency="0.019999999552965164 0.019999999552965164" numOctaves="3" seed="2943" />
+<feDisplacementMap in="shape" scale="8" xChannelSelector="R" yChannelSelector="G" result="displacedImage" width="100%" height="100%" />
+<feMerge result="effect1_texture_63_331">
+<feMergeNode in="displacedImage"/>
+</feMerge>
+</filter>
+<linearGradient id="paint0_linear_63_331" x1="132.467" y1="18.4022" x2="38.5652" y2="143.413" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FFD787"/>
+<stop offset="1" stop-color="#F8C35A"/>
+</linearGradient>
+<linearGradient id="paint1_linear_63_331" x1="109.424" y1="49.5109" x2="61.6087" y2="116.913" gradientUnits="userSpaceOnUse">
+<stop stop-color="#C84545"/>
+<stop offset="1" stop-color="#941F1F"/>
+</linearGradient>
+</defs>
+</svg>

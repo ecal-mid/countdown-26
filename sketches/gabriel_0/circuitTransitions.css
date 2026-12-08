@@ -1,0 +1,36 @@
+.circuit-transition {
+  position: fixed;
+  inset: 0;
+  z-index: 110;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  background: white;
+  perspective: 920px;
+}
+
+.circuit-transition-scene {
+  position: absolute;
+  display: grid;
+  place-items: center;
+  aspect-ratio: 1;
+}
+
+.circuit-transition-scene img,
+.circuit-transition-scene canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+}
+
+.circuit-transition-zero .circuit-transition-piste {
+  filter: url("#circuit-alpha");
+}
+
+.circuit-transition-filtres {
+  position: absolute;
+}
+
+.circuit-transition [hidden] {
+  display: none;
+}

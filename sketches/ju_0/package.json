@@ -1,0 +1,15 @@
+{
+  "private": true,
+  "sequence": {
+    "content": "0",
+    "author": "Ju",
+    "disabled": false
+  },
+  "scripts": {
+    "dev": "npm --prefix ../.. run dev"
+  },
+  "dependencies": {
+    "countdown-engine": "*",
+    "countdown-utils": "*"
+  }
+}

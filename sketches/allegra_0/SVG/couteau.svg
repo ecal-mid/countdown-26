@@ -1,0 +1,28 @@
+<svg width="227" height="775" viewBox="0 0 227 775" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g filter="url(#filter0_dg_48_456)">
+<path d="M98.3185 359.249C98.3185 359.249 61.507 315.9 43.3368 319.38C25.1666 322.861 -13.9444 44.2438 13.4398 17.1079C13.4398 17.1079 22.665 3.48537 31.2955 4.0151C39.3313 4.50833 47.0734 17.2839 47.0734 17.2839L116.488 355.769C116.488 355.769 215.055 726.852 213.479 739.881C211.902 752.91 207.128 762.972 195.028 765.815C182.368 768.79 174.204 758.094 166.336 748.911C158.467 739.727 98.3185 359.249 98.3185 359.249Z" fill="url(#paint0_linear_48_456)"/>
+</g>
+<defs>
+<filter id="filter0_dg_48_456" x="0" y="0" width="226.498" height="774.322" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dx="9" dy="4"/>
+<feGaussianBlur stdDeviation="2"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.25 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_48_456"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_48_456" result="shape"/>
+<feTurbulence type="fractalNoise" baseFrequency="0.02500000037252903 0.02500000037252903" numOctaves="3" seed="5972" />
+<feDisplacementMap in="shape" scale="8" xChannelSelector="R" yChannelSelector="G" result="displacedImage" width="100%" height="100%" />
+<feMerge result="effect2_texture_48_456">
+<feMergeNode in="displacedImage"/>
+</feMerge>
+</filter>
+<linearGradient id="paint0_linear_48_456" x1="187.159" y1="756.631" x2="25.2458" y2="12.3011" gradientUnits="userSpaceOnUse">
+<stop offset="0.00961538" stop-color="#F7F7F7"/>
+<stop offset="0.552003" stop-color="#BCBCBC"/>
+<stop offset="0.658654" stop-color="#F7F7F7"/>
+<stop offset="1" stop-color="#BBBBBB"/>
+</linearGradient>
+</defs>
+</svg>

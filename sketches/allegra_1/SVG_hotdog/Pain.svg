@@ -1,0 +1,50 @@
+<svg width="708" height="808" viewBox="0 0 708 808" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g filter="url(#filter0_g_36_82)">
+<rect x="4" y="4" width="700" height="800" rx="200" fill="url(#paint0_radial_36_82)"/>
+<ellipse cx="37.5" cy="391.5" rx="16.5" ry="23.5" fill="#D6AD45"/>
+<ellipse cx="659.5" cy="645.5" rx="16.5" ry="23.5" fill="#D6AD45"/>
+<ellipse cx="659.5" cy="323.5" rx="16.5" ry="23.5" fill="#D6AD45"/>
+<ellipse cx="660" cy="164.5" rx="12" ry="11.5" fill="#D6AD45"/>
+<ellipse cx="638.5" cy="129" rx="16.5" ry="16" fill="#D6AD45"/>
+<mask id="stroke0_36_82" fill="white">
+<path d="M649 290C649 295.523 644.299 300 638.5 300C632.701 300 628 295.523 628 290C628 284.477 632.701 280 638.5 280C644.299 280 649 284.477 649 290Z"/>
+</mask>
+<ellipse cx="638.5" cy="290" rx="10.5" ry="10" stroke-width="10" stroke="#D6AD45" mask="url(#stroke0_36_82)"/>
+<mask id="stroke1_36_82" fill="white">
+<path d="M653 687C653 692.523 648.299 697 642.5 697C636.701 697 632 692.523 632 687C632 681.477 636.701 677 642.5 677C648.299 677 653 681.477 653 687Z"/>
+</mask>
+<ellipse cx="642.5" cy="687" rx="10.5" ry="10" stroke-width="10" stroke="#D6AD45" mask="url(#stroke1_36_82)"/>
+<mask id="stroke2_36_82" fill="white">
+<path d="M676 590C676 599.941 668.613 608 659.5 608C650.387 608 643 599.941 643 590C643 580.059 650.387 572 659.5 572C668.613 572 676 580.059 676 590Z"/>
+</mask>
+<ellipse cx="659.5" cy="590" rx="16.5" ry="18" stroke-width="10" stroke="#D6AD45" mask="url(#stroke2_36_82)"/>
+<mask id="stroke3_36_82" fill="white">
+<path d="M62 433C62 440.18 56.6274 446 50 446C43.3726 446 38 440.18 38 433C38 425.82 43.3726 420 50 420C56.6274 420 62 425.82 62 433Z"/>
+</mask>
+<ellipse cx="50" cy="433" rx="12" ry="13" stroke-width="10" stroke="#D6AD45" mask="url(#stroke3_36_82)"/>
+<circle cx="52" cy="166" r="6.5" stroke-width="5" stroke="#D6AD45"/>
+<mask id="stroke4_36_82" fill="white">
+<path d="M73 676C73 686.493 65.165 695 55.5 695C45.835 695 38 686.493 38 676C38 665.507 45.835 657 55.5 657C65.165 657 73 665.507 73 676Z"/>
+</mask>
+<ellipse cx="55.5" cy="676" rx="17.5" ry="19" stroke-width="10" stroke="#D6AD45" mask="url(#stroke4_36_82)"/>
+<ellipse cx="660" cy="374.5" rx="11" ry="15.5" fill="#D6AD45"/>
+<ellipse cx="38" cy="194.5" rx="11" ry="15.5" fill="#D6AD45"/>
+<ellipse cx="38" cy="588.5" rx="11" ry="15.5" fill="#D6AD45"/>
+<ellipse cx="38" cy="637.5" rx="11" ry="15.5" fill="#D6AD45"/>
+</g>
+<defs>
+<filter id="filter0_g_36_82" x="0" y="0" width="708" height="808" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feTurbulence type="fractalNoise" baseFrequency="0.05000000074505806 0.05000000074505806" numOctaves="3" seed="3678" />
+<feDisplacementMap in="shape" scale="8" xChannelSelector="R" yChannelSelector="G" result="displacedImage" width="100%" height="100%" />
+<feMerge result="effect1_texture_36_82">
+<feMergeNode in="displacedImage"/>
+</feMerge>
+</filter>
+<radialGradient id="paint0_radial_36_82" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(354 404) rotate(90) scale(378 330.75)">
+<stop stop-color="#B27502"/>
+<stop offset="1" stop-color="#FFD15A"/>
+</radialGradient>
+</defs>
+</svg>

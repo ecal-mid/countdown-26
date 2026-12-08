@@ -1,0 +1,186 @@
+{
+	"upstream": "ecal-mid/countdown-26",
+	"forks": [
+		{
+			"owner": "Achille09122002",
+			"url": "https://github.com/Achille09122002/countdown-26",
+			"branch": "main",
+			"commit": "d2a0ea41b5732c4dbedf6b35443b46a7779dc85f",
+			"status": "integrated",
+			"sketches": {
+				"Achille-0": "achille_0",
+				"Achille-1": "achille_1",
+				"Achille-2": "achille_2",
+				"Achille-3": "achille_3"
+			},
+			"date": "2026-12-04 11:50",
+			"dynamicSounds": {}
+		},
+		{
+			"owner": "artistezlife-dotcom",
+			"url": "https://github.com/artistezlife-dotcom/countdown-26",
+			"branch": "main",
+			"commit": "6626e5c1ec8f330bd1effef814aee59ba341ab9b",
+			"status": "integrated",
+			"sketches": {
+				"Gabriel-0": "gabriel_0",
+				"Gabriel-1": "gabriel_1",
+				"Gabriel-2": "gabriel_2",
+				"Gabriel-3": "gabriel_3"
+			},
+			"date": "2026-12-06 20:10",
+			"dynamicSounds": {}
+		},
+		{
+			"owner": "Astr0boy1",
+			"url": "https://github.com/Astr0boy1/countdown-26",
+			"branch": "main",
+			"commit": "b6483f12e0ea571287ad4ac35ed2ccba17d1cf0c",
+			"status": "integrated",
+			"sketches": {
+				"Filipe-num0": "filipe_0",
+				"Filipe-num1": "filipe_1",
+				"Filipe-num2": "filipe_2",
+				"Filipe-num3": "filipe_3",
+				"son_countdown_FIlipe": "son_countdown_filipe"
+			},
+			"date": "2026-12-04 13:41",
+			"dynamicSounds": {}
+		},
+		{
+			"owner": "DOXE-II",
+			"url": "https://github.com/DOXE-II/countdown-26",
+			"branch": "main",
+			"commit": "60787511008c0ce6d443c225a838be662d564298",
+			"status": "integrated",
+			"sketches": {
+				"DamienRT_00": "damien_0",
+				"DamienRT_01": "damien_1",
+				"DamienRT_02": "damien_2",
+				"DamienRT_03": "damien_3"
+			},
+			"date": "2026-12-04 10:39",
+			"dynamicSounds": {}
+		},
+		{
+			"owner": "IvanKryzhantovskyi",
+			"url": "https://github.com/IvanKryzhantovskyi/countdown-26",
+			"branch": "main",
+			"commit": "0440247ee405d09d6e251b1f08f631c68a5e0e51",
+			"status": "integrated",
+			"sketches": {
+				"ivan-0": "ivan_0",
+				"ivan-1": "ivan_1",
+				"ivan-2": "ivan_2",
+				"ivan-3": "ivan_3"
+			},
+			"date": "2026-12-04 13:19",
+			"dynamicSounds": {}
+		},
+		{
+			"owner": "leanaguex8",
+			"url": "https://github.com/leanaguex8/countdown-26",
+			"branch": "main",
+			"commit": "378ff4f95568c2a0c867b6ff7e00ffb93c37007c",
+			"status": "integrated",
+			"sketches": {
+				"léana-0": "leana_0",
+				"léana-2": "leana_2",
+				"lénana-1": "leana_1",
+				"sample-léana-3": "leana_3"
+			},
+			"date": "2026-12-04 13:11",
+			"dynamicSounds": {}
+		},
+		{
+			"owner": "Mat-Mon",
+			"url": "https://github.com/Mat-Mon/countdown-26",
+			"branch": "main",
+			"commit": "02521b78c9a88cd30ea4a9a5e6109bd8508d73bf",
+			"status": "integrated",
+			"sketches": {
+				"mattias_0": "mattias_0",
+				"mattias_1": "mattias_1",
+				"mattias_2": "mattias_2",
+				"mattias_3": "mattias_3"
+			},
+			"date": "2026-12-04 11:55",
+			"dynamicSounds": {}
+		},
+		{
+			"owner": "Milacaca",
+			"url": "https://github.com/Milacaca/countdown-26",
+			"branch": "main",
+			"commit": "cf0f6798df69707ec0a36fa2098c0d215fb0b0aa",
+			"status": "integrated",
+			"sketches": {
+				"numero0Mila": "mila_0",
+				"numero1Mila": "mila_1",
+				"numero2Mila": "mila_2",
+				"numero3Mila": "mila_3"
+			},
+			"date": "2026-12-04 13:35",
+			"dynamicSounds": {}
+		},
+		{
+			"owner": "moccigatto",
+			"url": "https://github.com/moccigatto/countdown-26",
+			"branch": "main",
+			"commit": "dcce18c1681087dfbb5cd3da10c766f884907c2e",
+			"status": "integrated",
+			"sketches": {
+				"issey-sequence-0": "issey_0",
+				"issey-sequence-1": "issey_1",
+				"issey-sequence-2": "issey_2",
+				"issey-sequence-3": "issey_3"
+			},
+			"date": "2026-12-04 13:52",
+			"dynamicSounds": {}
+		},
+		{
+			"owner": "Polype-12",
+			"url": "https://github.com/Polype-12/countdown-26",
+			"branch": "main",
+			"commit": "8c65dc42626386116cd628ff59188c659beaaf8f",
+			"status": "integrated",
+			"sketches": {
+				"sample-sequence-0_Allegra": "allegra_0",
+				"sample-sequence-1_Allegra": "allegra_1",
+				"sample-sequence-2_Allegra": "allegra_2",
+				"sample-sequence-3-Allegra": "allegra_3"
+			},
+			"date": "2026-12-04 13:33",
+			"dynamicSounds": {}
+		},
+		{
+			"owner": "simonJeanneRod",
+			"url": "https://github.com/simonJeanneRod/countdown-26",
+			"branch": "main",
+			"commit": "14699824a4762d7d4ae989a28afe4c56a1f14702",
+			"status": "integrated",
+			"sketches": {
+				"sample-sequence-0 copy": "simon_0",
+				"sample-sequence-1 copy": "simon_1",
+				"sample-sequence-2 copy": "simon_2",
+				"sample-sequence-3 copy": "simon_3"
+			},
+			"date": "2026-12-04 13:51",
+			"dynamicSounds": {}
+		},
+		{
+			"owner": "violettejuice",
+			"url": "https://github.com/violettejuice/countdown-26",
+			"branch": "main",
+			"commit": "ceb59e5305764420bd0833743d51fe95a72d01a8",
+			"status": "integrated",
+			"sketches": {
+				"JustineSerra-0": "ju_0",
+				"JustineSerra-1": "ju_1",
+				"JustineSerra-2": "ju_2",
+				"JustineSerra-3": "ju_3"
+			},
+			"date": "2026-12-06 23:24",
+			"dynamicSounds": {}
+		}
+	]
+}
