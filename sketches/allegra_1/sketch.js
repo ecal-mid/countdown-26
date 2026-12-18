@@ -59,14 +59,18 @@ queue.src = new URL("./SVG_hotdog/queue.svg", import.meta.url).href
 const oignonClair = new Image()
 oignonClair.src = new URL("./SVG_hotdog/oigon clair.svg", import.meta.url).href
 
-const oignonFonce = new Image()
-oignonFonce.src = new URL("./SVG_hotdog/oignon foncé.svg", import.meta.url).href
+// const oignonFonce = new Image()
+// oignonFonce.src = new URL("./SVG_hotdog/oignon foncé.svg", import.meta.url).href
+// "oignon foncé.svg" is missing: use the light onion
+const oignonFonce = oignonClair
 
 const oignonClair2 = new Image()
 oignonClair2.src = new URL("./SVG_hotdog/oigon clair_2.svg", import.meta.url).href
 
-const oignonFonce2 = new Image()
-oignonFonce2.src = new URL("./SVG_hotdog/oignon foncé_2.svg", import.meta.url).href
+// const oignonFonce2 = new Image()
+// oignonFonce2.src = new URL("./SVG_hotdog/oignon foncé_2.svg", import.meta.url).href
+// "oignon foncé_2.svg" is missing: use the light onion
+const oignonFonce2 = oignonClair2
 
 const variantesOignons = [
 	{ clair: oignonClair, fonce: oignonFonce },
