@@ -68,7 +68,7 @@ const HAUTEUR_GOUTTE = 22
 // Petite fonction pour charger une image sans répéter le même code
 function creerImage(chemin) {
   const image = new Image()
-  image.src = new URL(chemin, import.meta.url).href
+  image.src = new URL(chemin, document.baseURI).href
   return image
 }
 
