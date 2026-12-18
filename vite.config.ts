@@ -10,8 +10,11 @@ function findSketchPages() {
         .filter(p => !p.split("/")[1].startsWith("_"))
 }
 
-// Sketches load files at runtime, e.g. fetch("assets/loop.mp3"), which Vite can't detect.
-// Copy each sketch's assets/ folder into the build unchanged.
+// Sketches load files at runtime, e.g. fetch("assets/loop.mp3") or img.src = "./crab.png",
+// which Vite can't detect. Copy every file of each sketch folder into the build unchanged
+// (wherever it sits: assets/, another subfolder or next to index.html), except the page
+// and code that Vite already bundled.
+const notCopied = /(^|\/)(index\.html|package\.json|node_modules|\.[^/]*)$|\.(m?[jt]sx?|css)$/
 function copySketchAssets(pages: string[]): Plugin {
     return {
         name: "copy-sketch-assets",
@@ -19,8 +22,10 @@ function copySketchAssets(pages: string[]): Plugin {
         closeBundle() {
             for (const page of pages) {
                 const dir = dirname(page)
-                if (existsSync(`${dir}/assets`))
-                    cpSync(`${dir}/assets`, `dist/${dir}/assets`, { recursive: true })
+                cpSync(dir, `dist/${dir}`, {
+                    recursive: true,
+                    filter: src => src === dir || !notCopied.test(src.replaceAll("\\", "/")),
+                })
             }
         },
     }
